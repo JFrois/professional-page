@@ -82,7 +82,7 @@ export const translations = {
       titleLine1: 'Do operacional',
       titleLine2: 'à engenharia.',
       narrativeIntro:
-        'Minha trajetória une o olhar analítico de quem viveu a dor operacional à capacidade técnica de construir arquiteturas robustas em automação, dados e inteligência artificial.',
+        'Comecei no jurídico imobiliário da Loft, entre contratos, registros e prazos, e foi ali que passei a automatizar o que travava a operação. Levei essa abordagem para QuintoAndar, VOSS Automotive, 99 e IBM. Hoje a história fecha um ciclo: sou Data Analyst na Thomson Reuters, na vertical Legal.',
       hybridVisionLabel: 'Visão híbrida:',
       hybridVisionText:
         'entendimento profundo da regra de negócio somado ao rigor de engenharia de software para transformar gargalos em soluções automatizadas de alto impacto.',
@@ -117,7 +117,7 @@ export const translations = {
           company: '99 (DiDi), IBM & Thomson Reuters',
           color: '#e8963c',
           description:
-            'Diagnóstico de causa raiz em SQL na operação crítica da 99Food e desenvolvimento de servidores MCP (FastMCP) para inteligência artificial e pipelines de dados com PostgreSQL e BI na IBM. Hoje, BI, automação e governança de dados na Thomson Reuters.',
+            'Diagnóstico de causa raiz em SQL na operação crítica da 99Food e desenvolvimento de servidores MCP (FastMCP) para inteligência artificial e pipelines de dados com PostgreSQL e BI na IBM. Hoje, de volta ao universo jurídico, BI, automação e governança de dados na Thomson Reuters.',
         },
       ],
     },
@@ -228,7 +228,7 @@ export const translations = {
       titleLine1: 'From operations',
       titleLine2: 'to engineering.',
       narrativeIntro:
-        'My career combines the analytical perspective of having faced operational friction with the technical capability to build robust architectures in automation, data, and AI.',
+        'I started in real estate legal operations at Loft, surrounded by contracts, registries, and deadlines, and that is where I began automating whatever slowed the work down. I took that approach to QuintoAndar, VOSS Automotive, 99, and IBM. Today the story comes full circle: I am a Data Analyst at Thomson Reuters, in the Legal vertical.',
       hybridVisionLabel: 'Hybrid perspective:',
       hybridVisionText:
         'deep understanding of business rules combined with software engineering rigor to turn bottlenecks into high-impact automated solutions.',
@@ -263,7 +263,7 @@ export const translations = {
           company: '99 (DiDi), IBM & Thomson Reuters',
           color: '#e8963c',
           description:
-            'SQL root-cause diagnostics across critical 99Food operations and building MCP servers (FastMCP) for AI agents alongside PostgreSQL data pipelines and enterprise BI at IBM. Today, BI, automation, and data governance at Thomson Reuters.',
+            'SQL root-cause diagnostics across critical 99Food operations and building MCP servers (FastMCP) for AI agents alongside PostgreSQL data pipelines and enterprise BI at IBM. Today, back in the legal field, BI, automation, and data governance at Thomson Reuters.',
         },
       ],
     },

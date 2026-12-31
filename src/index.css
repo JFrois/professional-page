@@ -2641,7 +2641,7 @@ h3,
 /* 10. Layouts de Duas Colunas (Sobre e Contato) */
 .two-col {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
   width: 100%;
 }
