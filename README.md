@@ -6,16 +6,16 @@
 
 ## 🚀 Overview
 
-This repository contains the source code for Juan de Lucas Frois's professional portfolio. Built with **React 19** and **Vite**, it features custom canvas particle dynamics, scroll-driven interactive energy lines, responsive layouts, and a clean data-driven architecture.
+This repository contains the source code for Juan de Lucas Frois's professional portfolio. Built with **React 19** and **Vite**, it shows each project by the time it gave back, with layouts made for desktop, tablet, and mobile, and a data-driven architecture.
 
 ### ✨ Key Features
 
-- **Interactive Canvas Background**: Real-time particle and code matrix animations responding to viewport scrolling.
-- **Scroll-Driven Hero**: 400vh scroll trajectory with reactive opacity transitions and orbital energy waveforms.
+- **Before and After Bars**: Each project compares how long a routine took before and after, drawn to one scale.
+- **Portuguese and English**: Every text switches language, including the resume download.
+- **Light and Dark Themes**: Follows the system setting and remembers a manual choice.
 - **Career Timeline**: Interactive expandable trajectory showcasing experiences at Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar, and Loft.
-- **Project Showcase**: Bento-style grid with custom layouts, impact metrics, and technology chips.
 - **Data-Driven Architecture**: Separation of concerns between UI components and structured JSON data.
-- **Accessibility & Performance**: Semantic HTML5, smooth scroll behavior, responsive clamp-based typography, and zero heavy styling dependencies.
+- **Accessibility & Performance**: Semantic HTML5, keyboard navigation, reduced motion support, and no styling dependencies.
 
 ---
 
@@ -23,9 +23,9 @@ This repository contains the source code for Juan de Lucas Frois's professional 
 
 - **Framework**: [React 19](https://react.dev/)
 - **Bundler / Dev Server**: [Vite 8](https://vite.dev/)
-- **Styling**: Vanilla CSS (CSS Variables, Modern Flexbox & Grid, Glassmorphism, Micro-animations)
+- **Styling**: Vanilla CSS (CSS Variables, Flexbox & Grid)
 - **Linting & Formatting**: [ESLint](https://eslint.org/) & [Prettier](https://prettier.io/)
-- **Typography**: Outfit, JetBrains Mono, DM Serif Display (Google Fonts)
+- **Typography**: Archivo (Google Fonts)
 
 ---
 
@@ -40,24 +40,24 @@ professional-page/
 │   ├── assets/             # Images and local graphic assets
 │   │   └── perfillinkedin.jpeg
 │   ├── components/         # Reusable React UI components
-│   │   ├── About.jsx       # Biography, metrics, education, and language proficiencies
-│   │   ├── BackgroundCanvas.jsx # Interactive particle canvas animation
-│   │   ├── Contato.jsx     # Contact info and social profile links
-│   │   ├── Cursor.jsx      # Fluid custom cursor
-│   │   ├── Footer.jsx      # Semantic footer with navigation links
-│   │   ├── Hero.jsx        # Landing hero section with scroll indicators
-│   │   ├── Navbar.jsx      # Sticky navigation bar with smooth scroll
-│   │   ├── ProjectCard.jsx # Modular project card with hover states
-│   │   ├── Projetos.jsx    # Projects grid showcase
+│   │   ├── About.jsx       # Story, education, certifications, and languages
+│   │   ├── Contato.jsx     # Email, profiles, and resume downloads
+│   │   ├── Footer.jsx      # Copyright and location
+│   │   ├── Hero.jsx        # Opening statement, photo, and main actions
+│   │   ├── Navbar.jsx      # Sticky header with language and theme switches
+│   │   ├── ProjectCard.jsx # Expandable project row
+│   │   ├── PlusIcon.jsx    # Icon of the expandable rows
+│   │   ├── Projetos.jsx    # Projects list
 │   │   ├── Skills.jsx      # Technical skills categorized by domain
-│   │   └── Trajetoria.jsx  # Interactive career timeline
+│   │   ├── TimeBars.jsx    # Before and after bars of a project
+│   │   └── Trajetoria.jsx  # Expandable career timeline
 │   ├── data/               # Structured data layer
 │   │   ├── experiences.json # Career history and key accomplishments
-│   │   ├── profile.json    # Personal info, stats, certifications, and code snippets
+│   │   ├── profile.json    # Personal info, links, education, and certifications
 │   │   ├── projects.json   # Featured projects, impacts, and technologies
 │   │   └── skills.json     # Technical and domain skills
-│   ├── App.jsx             # Root layout and scroll coordination
-│   ├── index.css           # Global design tokens, typography, and utility classes
+│   ├── App.jsx             # Root layout and active section
+│   ├── index.css           # Design tokens and styles by section
 │   └── main.jsx            # Application entry point
 ├── .gitignore              # Git ignore rules for Node, IDEs, and OS
 ├── .prettierrc             # Code formatting configuration

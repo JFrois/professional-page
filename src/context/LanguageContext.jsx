@@ -98,32 +98,20 @@ export function LanguageProvider({ children }) {
     [lang]
   )
 
-  // Active CV information according to language
-  const activeCv = useMemo(() => {
-    return isPt
-      ? {
-          key: 'pt',
-          langCode: 'pt-BR',
-          url: '/curriculos/juan-frois-cv-pt.pdf',
-          filename: 'juan-frois-cv-pt.pdf',
-          label: 'Baixar CV (PDF)',
-          heroLabel: 'Baixar Currículo (PDF)',
-          shortLabel: 'PT-BR',
-          fullTitle: 'Português (Brasil)',
-          flag: '🇧🇷',
-        }
-      : {
-          key: 'en',
-          langCode: 'en-US',
-          url: '/curriculos/juan-frois-resume-en.pdf',
-          filename: 'juan-frois-resume-en.pdf',
-          label: 'Download Resume (PDF)',
-          heroLabel: 'Download Resume (PDF)',
-          shortLabel: 'EN',
-          fullTitle: 'English (US)',
-          flag: '🇺🇸',
-        }
-  }, [isPt])
+  // Resume that matches the active language
+  const activeCv = useMemo(
+    () =>
+      isPt
+        ? {
+            url: '/curriculos/juan-frois-cv-pt.pdf',
+            filename: 'juan-frois-cv-pt.pdf',
+          }
+        : {
+            url: '/curriculos/juan-frois-resume-en.pdf',
+            filename: 'juan-frois-resume-en.pdf',
+          },
+    [isPt]
+  )
 
   const contextValue = useMemo(
     () => ({
@@ -139,8 +127,6 @@ export function LanguageProvider({ children }) {
   )
 
   return (
-    <LanguageContext.Provider value={contextValue}>
-      {children}
-    </LanguageContext.Provider>
+    <LanguageContext.Provider value={contextValue}>{children}</LanguageContext.Provider>
   )
 }

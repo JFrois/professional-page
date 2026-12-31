@@ -7,11 +7,10 @@
       "en": "Data Analyst"
     },
     "period": {
-      "pt": "Nov 2026 — Presente",
-      "en": "Nov 2026 — Present"
+      "pt": "desde nov 2026",
+      "en": "since Nov 2026"
     },
     "current": true,
-    "color": "#e8963c",
     "bullets": {
       "pt": [
         "Business Intelligence: desenvolvimento e manutenção de dashboards em Power BI para acompanhar performance, backlog, produtividade e SLAs das áreas de Onboarding, Projetos e Customer Success na vertical Legal.",
@@ -42,11 +41,10 @@
       "en": "Data Analysis and Automation Intern"
     },
     "period": {
-      "pt": "Abr 2026 — Nov 2026",
-      "en": "Apr 2026 — Nov 2026"
+      "pt": "abr 2026 a nov 2026",
+      "en": "Apr 2026 to Nov 2026"
     },
     "current": false,
-    "color": "#6e9ecf",
     "bullets": {
       "pt": [
         "Nexus-Status (Servidor MCP para IA): reduziu o tempo de obtenção de métricas pelos Center Leaders de 2h–4h de fila para geração instantânea via agentes de IA.",
@@ -80,11 +78,10 @@
       "en": "CX Product Operations Intern (data focus)"
     },
     "period": {
-      "pt": "Dez 2025 — Abr 2026",
-      "en": "Dec 2025 — Apr 2026"
+      "pt": "dez 2025 a abr 2026",
+      "en": "Dec 2025 to Apr 2026"
     },
     "current": false,
-    "color": "#c9622f",
     "bullets": {
       "pt": [
         "Análises quantitativas e diagnóstico de causa raiz em SQL (SQL root cause) na operação 99Food (Brasil e SSL) para mapear atritos técnicos na jornada do usuário e priorizar correções de bugs junto à engenharia.",
@@ -111,11 +108,10 @@
       "en": "Development & Innovation Intern"
     },
     "period": {
-      "pt": "Jun 2025 — Dez 2025",
-      "en": "Jun 2025 — Dec 2025"
+      "pt": "jun 2025 a dez 2025",
+      "en": "Jun 2025 to Dec 2025"
     },
     "current": false,
-    "color": "#e8963c",
     "bullets": {
       "pt": [
         "Redução de mais de 90% no tempo de processamento manual das rotinas atendidas com aplicações Python, RPA e Power Platform.",
@@ -147,11 +143,10 @@
       "en": "Operations Analyst (automation and Python focus)"
     },
     "period": {
-      "pt": "Out 2024 — Jun 2025",
-      "en": "Oct 2024 — Jun 2025"
+      "pt": "out 2024 a jun 2025",
+      "en": "Oct 2024 to Jun 2025"
     },
     "current": false,
-    "color": "#6e9ecf",
     "bullets": {
       "pt": [
         "Desenvolvimento de automação via API e scripts Python para criação automática de casos internos e disparo de comunicações estruturadas em massa, além de manutenção de dashboards operacionais no Zendesk."
@@ -170,16 +165,14 @@
       "en": "Career Transition"
     },
     "role": {
-      "pt": "Transição de Carreira & Dedicação Acadêmica em Tecnologia",
-      "en": "Career Transition & Academic Focus in Technology"
+      "pt": "Dedicação à graduação e a projetos práticos",
+      "en": "Focus on my degree and hands-on projects"
     },
     "period": {
-      "pt": "Mar 2023 — Set 2024",
-      "en": "Mar 2023 — Sep 2024"
+      "pt": "mar 2023 a set 2024",
+      "en": "Mar 2023 to Sep 2024"
     },
     "current": false,
-    "isTransition": true,
-    "color": "#8b9bb4",
     "bullets": {
       "pt": [
         "Dedicação integral à graduação em Análise e Desenvolvimento de Sistemas (UNINTER) e construção de projetos práticos em Python, SQL, Automação (RPA) e Engenharia de Dados para transição definitiva da área de Operações Jurídicas para Tecnologia."
@@ -205,11 +198,10 @@
       "en": "Process & Insights Analyst"
     },
     "period": {
-      "pt": "Mai 2022 — Mar 2023",
-      "en": "May 2022 — Mar 2023"
+      "pt": "mai 2022 a mar 2023",
+      "en": "May 2022 to Mar 2023"
     },
     "current": false,
-    "color": "#7a7060",
     "bullets": {
       "pt": [
         "Implementação de fluxos automatizados de dados contratuais que reduziram em -50% o tempo de processamento operacional e geraram ganho de 10% em eficiência contratual.",
@@ -230,11 +222,10 @@
       "en": "Real Estate Legal Analyst"
     },
     "period": {
-      "pt": "Ago 2020 — Mai 2022",
-      "en": "Aug 2020 — May 2022"
+      "pt": "ago 2020 a mai 2022",
+      "en": "Aug 2020 to May 2022"
     },
     "current": false,
-    "color": "#7a7060",
     "bullets": {
       "pt": [
         "Desenvolvimento de dashboards para as equipes de escrituras e registros, em colaboração com times de tecnologia para otimizar tarefas de registro imobiliário.",
@@ -261,11 +252,10 @@
       "en": "Real Estate Legal Assistant"
     },
     "period": {
-      "pt": "Nov 2019 — Ago 2020",
-      "en": "Nov 2019 — Aug 2020"
+      "pt": "nov 2019 a ago 2020",
+      "en": "Nov 2019 to Aug 2020"
     },
     "current": false,
-    "color": "#7a7060",
     "bullets": {
       "pt": [
         "Elaboração, análise e verificação de contratos e minutas em transações imobiliárias."
