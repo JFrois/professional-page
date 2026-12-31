@@ -12,7 +12,7 @@ This repository contains the source code for Juan de Lucas Frois's professional 
 
 - **Interactive Canvas Background**: Real-time particle and code matrix animations responding to viewport scrolling.
 - **Scroll-Driven Hero**: 400vh scroll trajectory with reactive opacity transitions and orbital energy waveforms.
-- **Career Timeline**: Interactive expandable trajectory showcasing experiences at IBM, 99 (DiDi), VOSS Automotive, QuintoAndar, and Loft.
+- **Career Timeline**: Interactive expandable trajectory showcasing experiences at Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar, and Loft.
 - **Project Showcase**: Bento-style grid with custom layouts, impact metrics, and technology chips.
 - **Data-Driven Architecture**: Separation of concerns between UI components and structured JSON data.
 - **Accessibility & Performance**: Semantic HTML5, smooth scroll behavior, responsive clamp-based typography, and zero heavy styling dependencies.

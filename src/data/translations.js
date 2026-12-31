@@ -38,7 +38,7 @@ export const translations = {
       cvEnTitle: 'Resume in English',
       kpi1Title: '+90% de redução em tempo de rotinas manuais',
       kpi2Title: 'De 2h–4h para segundos com IA (MCP) e SQL',
-      kpi3Title: 'IBM, 99 (DiDi), VOSS Automotive, QuintoAndar e Loft',
+      kpi3Title: 'Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar e Loft',
       chipMcp: 'Servidores MCP & IA',
     },
     projects: {
@@ -114,10 +114,10 @@ export const translations = {
         {
           step: '03',
           title: 'Engenharia de Dados & Servidores de IA',
-          company: '99 (DiDi) & IBM',
+          company: '99 (DiDi), IBM & Thomson Reuters',
           color: '#e8963c',
           description:
-            'Diagnóstico de causa raiz em SQL na operação crítica da 99Food e desenvolvimento de servidores MCP (FastMCP) para inteligência artificial e pipelines de dados com PostgreSQL e BI na IBM.',
+            'Diagnóstico de causa raiz em SQL na operação crítica da 99Food e desenvolvimento de servidores MCP (FastMCP) para inteligência artificial e pipelines de dados com PostgreSQL e BI na IBM. Hoje, BI, automação e governança de dados na Thomson Reuters.',
         },
       ],
     },
@@ -126,7 +126,7 @@ export const translations = {
       titleLine1: 'Vamos conversar?',
       titleLine2: 'construir soluções',
       description:
-        'Aberto a oportunidades em Engenharia de Software, Automação (RPA), Dados e IA.',
+        'Vamos trocar ideias sobre Engenharia de Software, Automação (RPA), Dados e IA.',
       connectLinkedin: 'Conectar no LinkedIn ↗',
       sendEmail: 'Enviar E-mail',
       directEmail: 'E-MAIL DIRETO',
@@ -184,7 +184,7 @@ export const translations = {
       cvEnTitle: 'Resume in English',
       kpi1Title: '+90% manual processing reduction in workflows',
       kpi2Title: 'From 2h–4h to seconds with AI (MCP) & SQL',
-      kpi3Title: 'IBM, 99 (DiDi), VOSS Automotive, QuintoAndar & Loft',
+      kpi3Title: 'Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar & Loft',
       chipMcp: 'MCP Servers & AI',
     },
     projects: {
@@ -260,10 +260,10 @@ export const translations = {
         {
           step: '03',
           title: 'Data Engineering & AI Servers',
-          company: '99 (DiDi) & IBM',
+          company: '99 (DiDi), IBM & Thomson Reuters',
           color: '#e8963c',
           description:
-            'SQL root-cause diagnostics across critical 99Food operations and building MCP servers (FastMCP) for AI agents alongside PostgreSQL data pipelines and enterprise BI at IBM.',
+            'SQL root-cause diagnostics across critical 99Food operations and building MCP servers (FastMCP) for AI agents alongside PostgreSQL data pipelines and enterprise BI at IBM. Today, BI, automation, and data governance at Thomson Reuters.',
         },
       ],
     },
@@ -272,7 +272,7 @@ export const translations = {
       titleLine1: "Let's talk?",
       titleLine2: 'build solutions',
       description:
-        'Open to opportunities in Software Engineering, Automation (RPA), Data, and AI.',
+        'Happy to talk about Software Engineering, Automation (RPA), Data, and AI.',
       connectLinkedin: 'Connect on LinkedIn ↗',
       sendEmail: 'Send Email',
       directEmail: 'DIRECT EMAIL',

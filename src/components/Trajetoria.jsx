@@ -7,7 +7,7 @@ import { useLanguage } from '../hooks/useLanguage.js'
 function HighlightedBullet({ text, color }) {
   // Regex to match specific impact metrics and numbers in both PT and EN
   const metricRegex =
-    /(2h–4h(?: de fila)? para geração instantânea|2h–4h queue to instant generation|2h–4h para instantâneo|1h\/arquivo(?: manual)?|1h per manual file|SQL root cause|diagnóstico de causa raiz em SQL|18h[–-]36h poupadas|18h to 36h saved|18h a 36h|3h para 10[–-]20min|3h down to 10[–-]20 min|~3 horas para 10 a 20 minutos|-93% tempo|-93% reduction|-93%|\+?90%|automação via API|API automations|-50% tempo|-50%|\+25% precisão|\+25%|5 min para 20s|5 min to 20s|7 workflows|10% em eficiência|10% in efficiency)/gi
+    /(2h–4h(?: de fila)? para geração instantânea|2h–4h queue to instant generation|2h–4h para instantâneo|1h\/arquivo(?: manual)?|1h per manual file|SQL root cause|diagnóstico de causa raiz em SQL|18h[–-]36h poupadas|18h to 36h saved|18h a 36h|3h para 10[–-]20min|3h down to 10[–-]20 min|~3 horas para 10 a 20 minutos|mais de 90%|over 90%|-93%|\+?90%|automação via API|API automations|-50% tempo|-50%|\+25% precisão|\+25%|5 min para 20s|5 min to 20s|7 workflows|10% em eficiência|10% in efficiency)/gi
 
   const parts = text.split(metricRegex)
 
@@ -47,7 +47,9 @@ export default function Trajetoria() {
   const { t, localize } = useLanguage()
   const sectionRef = useRef(null)
   const [isVisible, setIsVisible] = useState(false)
-  const [activeCompany, setActiveCompany] = useState('IBM')
+  const [activeId, setActiveId] = useState(
+    () => experiencesData.find((exp) => exp.current)?.id ?? null
+  )
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -66,8 +68,8 @@ export default function Trajetoria() {
     return () => observer.disconnect()
   }, [])
 
-  const toggleCompany = (company) => {
-    setActiveCompany((prev) => (prev === company ? null : company))
+  const toggleExperience = (id) => {
+    setActiveId((prev) => (prev === id ? null : id))
   }
 
   return (
@@ -102,7 +104,7 @@ export default function Trajetoria() {
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
         {experiencesData.map((exp, idx) => {
-          const isExpanded = activeCompany === exp.company
+          const isExpanded = activeId === exp.id
           const companyName = exp.companyLabel ? localize(exp.companyLabel) : exp.company
           const roleTitle = localize(exp.role)
           const periodText = localize(exp.period)
@@ -110,7 +112,7 @@ export default function Trajetoria() {
 
           return (
             <div
-              key={exp.company}
+              key={exp.id}
               className="reveal timeline-row"
               style={{
                 transitionDelay: `${idx * 80}ms`,
@@ -164,11 +166,11 @@ export default function Trajetoria() {
               {/* Experience Card taking 100% of usable width */}
               <div
                 className="card"
-                onClick={() => toggleCompany(exp.company)}
+                onClick={() => toggleExperience(exp.id)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault()
-                    toggleCompany(exp.company)
+                    toggleExperience(exp.id)
                   }
                 }}
                 role="button"
@@ -313,7 +315,7 @@ export default function Trajetoria() {
                     >
                       {exp.tech.map((tItem) => (
                         <span
-                          key={tItem}
+                          key={localize(tItem)}
                           className="chip"
                           style={{
                             borderColor: `${exp.color}44`,
@@ -321,7 +323,7 @@ export default function Trajetoria() {
                             background: `${exp.color}11`,
                           }}
                         >
-                          {tItem}
+                          {localize(tItem)}
                         </span>
                       ))}
                     </div>
