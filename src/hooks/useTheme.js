@@ -87,7 +87,7 @@ export function useTheme() {
     if (metaThemeColor) {
       metaThemeColor.setAttribute(
         'content',
-        resolvedTheme === 'dark' ? '#090d16' : '#f8fafc'
+        resolvedTheme === 'dark' ? '#0b1220' : '#f4f6fa'
       )
     }
   }, [themeMode, resolvedTheme])

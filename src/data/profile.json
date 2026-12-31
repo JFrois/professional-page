@@ -46,104 +46,38 @@
     "pt": "/curriculos/juan-frois-cv-pt.pdf",
     "en": "/curriculos/juan-frois-resume-en.pdf"
   },
-  "stats": [
-    {
-      "num": "+90%",
-      "label": {
-        "pt": "Redução no tempo de processamento manual nas rotinas atendidas",
-        "en": "Reduction in manual processing time across automated workflows"
-      },
-      "color": "#e8963c"
-    },
-    {
-      "num": {
-        "pt": "2h–4h → Segundos",
-        "en": "2h–4h → Seconds"
-      },
-      "label": {
-        "pt": "Acesso instantâneo a métricas executivas com agentes de IA (MCP) e SQL",
-        "en": "Instant executive metrics access powered by AI agents (MCP) and SQL"
-      },
-      "color": "#6e9ecf"
-    },
-    {
-      "num": {
-        "pt": "5+ Empresas",
-        "en": "5+ Companies"
-      },
-      "label": {
-        "pt": "Trajetória em Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar e Loft",
-        "en": "Track record at Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar, and Loft"
-      },
-      "color": "#c9622f"
-    }
-  ],
-  "heroMetrics": [
-    {
-      "metric": "+90%",
-      "label": {
-        "pt": "Redução no tempo de processamento manual nas rotinas atendidas",
-        "en": "Reduction in manual processing time across automated workflows"
-      },
-      "color": "#e8963c"
-    },
-    {
-      "metric": {
-        "pt": "2h–4h → Segundos",
-        "en": "2h–4h → Seconds"
-      },
-      "label": {
-        "pt": "Acesso instantâneo a métricas executivas com agentes de IA (MCP) e SQL",
-        "en": "Instant executive metrics access powered by AI agents (MCP) and SQL"
-      },
-      "color": "#6e9ecf"
-    },
-    {
-      "metric": {
-        "pt": "5+ Empresas",
-        "en": "5+ Companies"
-      },
-      "label": {
-        "pt": "Trajetória em Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar e Loft",
-        "en": "Track record at Thomson Reuters, IBM, 99 (DiDi), VOSS Automotive, QuintoAndar, and Loft"
-      },
-      "color": "#c9622f"
-    }
-  ],
   "education": [
     {
       "institution": "FIAP",
       "course": {
-        "pt": "Ciência da Computação (conclusão prevista: dezembro de 2028)",
-        "en": "Computer Science (expected completion: December 2028)"
+        "pt": "Ciência da Computação",
+        "en": "Computer Science"
       },
       "degree": {
         "pt": "Bacharelado",
         "en": "Bachelor's Degree"
       },
       "period": "2025 – 2028",
-      "status": {
-        "pt": "Em andamento",
-        "en": "Expected completion"
-      },
-      "current": true
+      "completion": {
+        "pt": "conclusão prevista em dezembro de 2028",
+        "en": "expected completion in December 2028"
+      }
     },
     {
       "institution": "UNINTER",
       "course": {
-        "pt": "Análise e Desenvolvimento de Sistemas (concluído em dezembro de 2024)",
-        "en": "Systems Analysis and Development (completed in December 2024)"
+        "pt": "Análise e Desenvolvimento de Sistemas",
+        "en": "Systems Analysis and Development"
       },
       "degree": {
         "pt": "Tecnólogo",
         "en": "Associate Degree"
       },
       "period": "2022 – 2024",
-      "status": {
-        "pt": "Concluído",
-        "en": "Completed"
-      },
-      "current": false
+      "completion": {
+        "pt": "concluído em dezembro de 2024",
+        "en": "completed in December 2024"
+      }
     }
   ],
   "languages": [
@@ -155,8 +89,7 @@
       "level": {
         "pt": "Nativo",
         "en": "Native"
-      },
-      "variant": "amber"
+      }
     },
     {
       "name": {
@@ -166,8 +99,7 @@
       "level": {
         "pt": "Avançado",
         "en": "Advanced"
-      },
-      "variant": "steel"
+      }
     }
   ],
   "certifications": [
@@ -206,22 +138,5 @@
       },
       "issuer": "Alura"
     }
-  ],
-  "codeSnippets": [
-    { "text": "@mcp.tool()", "color": "#e8963c" },
-    { "text": "async def query_metrics(ctx: Context) -> dict:", "color": "#6e9ecf" },
-    { "text": "    async with pool.acquire() as conn:", "color": "#c792ea" },
-    { "text": "        return await conn.fetch(sql, *params)", "color": "#a8d98f" },
-    { "text": "schema = DataFrameSchema({ 'kpi': Column(Float) })", "color": "#6e9ecf" },
-    { "text": "validated_df = schema.validate(df)", "color": "#a8d98f" },
-    { "text": "pipeline.execute_transaction(conn)", "color": "#e8963c" },
-    {
-      "text": "metrics = calculate_speedup(before='4h', after='instant')",
-      "color": "#c792ea"
-    },
-    { "text": "# Nexus-Status MCP Server · IBM Watsonx", "color": "#4a4540" },
-    { "text": "system.status = \"OPTIMIZED_NOMINAL\"", "color": "#a8d98f" },
-    { "text": "bot = SeleniumRPA(target='Protheus ERP')", "color": "#6e9ecf" },
-    { "text": "bot.process_orders(efficiency='+90%')", "color": "#a8d98f" }
   ]
 }
