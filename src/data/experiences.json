@@ -1,16 +1,52 @@
 [
   {
+    "id": "thomson-reuters",
+    "company": "Thomson Reuters",
+    "role": {
+      "pt": "Data Analyst",
+      "en": "Data Analyst"
+    },
+    "period": {
+      "pt": "Nov 2026 — Presente",
+      "en": "Nov 2026 — Present"
+    },
+    "current": true,
+    "color": "#e8963c",
+    "bullets": {
+      "pt": [
+        "Business Intelligence: desenvolvimento e manutenção de dashboards em Power BI para acompanhar performance, backlog, produtividade e SLAs das áreas de Onboarding, Projetos e Customer Success na vertical Legal.",
+        "Automação & IA aplicada: fluxos automatizados em Power Automate, scripts de consolidação de dados e suporte a iniciativas de Inteligência Artificial nos processos internos.",
+        "Dados & negócio: extração, tratamento e cruzamento de múltiplas fontes via SQL, traduzindo demandas das áreas em análises para a tomada de decisão de stakeholders e liderança."
+      ],
+      "en": [
+        "Business Intelligence: building and maintaining Power BI dashboards that track performance, backlog, productivity, and SLAs for the Onboarding, Projects, and Customer Success teams in the Legal vertical.",
+        "Automation & applied AI: automated Power Automate flows, data consolidation scripts, and support for Artificial Intelligence initiatives in internal processes.",
+        "Data & business: extracting, cleaning, and cross-referencing multiple sources with SQL, turning business requests into analyses that support stakeholder and leadership decisions."
+      ]
+    },
+    "tech": [
+      "Power BI",
+      "SQL",
+      "Power Automate",
+      {
+        "pt": "Governança de Dados",
+        "en": "Data Governance"
+      }
+    ]
+  },
+  {
+    "id": "ibm",
     "company": "IBM",
     "role": {
       "pt": "Estagiário de Análise de Dados e Automações",
       "en": "Data Analysis and Automation Intern"
     },
     "period": {
-      "pt": "Abr 2026 — Presente",
-      "en": "Apr 2026 — Present"
+      "pt": "Abr 2026 — Nov 2026",
+      "en": "Apr 2026 — Nov 2026"
     },
-    "current": true,
-    "color": "#e8963c",
+    "current": false,
+    "color": "#6e9ecf",
     "bullets": {
       "pt": [
         "Nexus-Status (Servidor MCP para IA): reduziu o tempo de obtenção de métricas pelos Center Leaders de 2h–4h de fila para geração instantânea via agentes de IA.",
@@ -37,6 +73,7 @@
     ]
   },
   {
+    "id": "99-didi",
     "company": "99 (DiDi)",
     "role": {
       "pt": "Estagiário de Product Operations CX (foco em dados)",
@@ -47,7 +84,7 @@
       "en": "Dec 2025 — Apr 2026"
     },
     "current": false,
-    "color": "#6e9ecf",
+    "color": "#c9622f",
     "bullets": {
       "pt": [
         "Análises quantitativas e diagnóstico de causa raiz em SQL (SQL root cause) na operação 99Food (Brasil e SSL) para mapear atritos técnicos na jornada do usuário e priorizar correções de bugs junto à engenharia.",
@@ -67,6 +104,7 @@
     ]
   },
   {
+    "id": "voss",
     "company": "VOSS Automotive Brasil",
     "role": {
       "pt": "Estagiário de Desenvolvimento & Inovação",
@@ -77,16 +115,16 @@
       "en": "Jun 2025 — Dec 2025"
     },
     "current": false,
-    "color": "#c9622f",
+    "color": "#e8963c",
     "bullets": {
       "pt": [
-        "Redução de -93% no tempo de processamento manual das rotinas atendidas com aplicações Python, RPA e Power Platform.",
+        "Redução de mais de 90% no tempo de processamento manual das rotinas atendidas com aplicações Python, RPA e Power Platform.",
         "Automatizador de Pedidos B2B: eliminou de 18h a 36h de trabalho manual por ciclo (18h–36h poupadas a cada rodada de pedidos reduzidos ao login).",
         "BI Aftermarket: reduziu a análise de oportunidades por planta de 3h para 10–20min (de ~3 horas para 10 a 20 minutos).",
         "RPA TOTVS Protheus & Buscador VOSS: cadastro reduzido de 5 min para 20s por produto e consultas de estoque reduzidas de horas/dias para segundos."
       ],
       "en": [
-        "-93% reduction in manual processing time across automated routines using Python applications, RPA, and Power Platform.",
+        "Over 90% reduction in manual processing time across automated routines using Python applications, RPA, and Power Platform.",
         "B2B Order Automation: eliminated 18h to 36h of manual effort per cycle (18h–36h saved on every order run reduced to login).",
         "Aftermarket BI: cut opportunity analysis per plant from 3h down to 10–20 min (from ~3 hours to 10–20 minutes).",
         "TOTVS Protheus RPA & VOSS Search: slashed product registration from 5 min to 20s and inventory lookups from hours/days to seconds."
@@ -102,6 +140,7 @@
     ]
   },
   {
+    "id": "quintoandar",
     "company": "Grupo QuintoAndar",
     "role": {
       "pt": "Analista de Operações (foco em automação e Python)",
@@ -124,6 +163,7 @@
     "tech": ["Python", "APIs REST", "Zendesk", "SQL", "Automação Operacional"]
   },
   {
+    "id": "career-transition",
     "company": "Transição de Carreira",
     "companyLabel": {
       "pt": "Transição de Carreira",
@@ -158,14 +198,15 @@
     ]
   },
   {
+    "id": "loft-process-insights",
     "company": "Loft",
     "role": {
-      "pt": "Analista de Process & Insights / Analista e Assistente Jurídico Imobiliário",
-      "en": "Process & Insights Analyst / Real Estate Legal Analyst & Assistant"
+      "pt": "Analista de Process & Insights",
+      "en": "Process & Insights Analyst"
     },
     "period": {
-      "pt": "Nov 2019 — Mar 2023",
-      "en": "Nov 2019 — Mar 2023"
+      "pt": "Mai 2022 — Mar 2023",
+      "en": "May 2022 — Mar 2023"
     },
     "current": false,
     "color": "#7a7060",
@@ -180,5 +221,68 @@
       ]
     },
     "tech": ["Salesforce", "Looker", "Jira", "Python", "Process & Insights"]
+  },
+  {
+    "id": "loft-legal-analyst",
+    "company": "Loft",
+    "role": {
+      "pt": "Analista Jurídico Imobiliário",
+      "en": "Real Estate Legal Analyst"
+    },
+    "period": {
+      "pt": "Ago 2020 — Mai 2022",
+      "en": "Aug 2020 — May 2022"
+    },
+    "current": false,
+    "color": "#7a7060",
+    "bullets": {
+      "pt": [
+        "Desenvolvimento de dashboards para as equipes de escrituras e registros, em colaboração com times de tecnologia para otimizar tarefas de registro imobiliário.",
+        "Monitoramento contínuo de processos jurídicos para evitar perda de prazos."
+      ],
+      "en": [
+        "Built dashboards for the deeds and registry teams, collaborating with technology teams to streamline real estate registration tasks.",
+        "Continuously monitored legal processes to prevent missed deadlines."
+      ]
+    },
+    "tech": [
+      "Dashboards",
+      {
+        "pt": "Operações Jurídicas",
+        "en": "Legal Operations"
+      }
+    ]
+  },
+  {
+    "id": "loft-legal-assistant",
+    "company": "Loft",
+    "role": {
+      "pt": "Assistente Jurídico Imobiliário",
+      "en": "Real Estate Legal Assistant"
+    },
+    "period": {
+      "pt": "Nov 2019 — Ago 2020",
+      "en": "Nov 2019 — Aug 2020"
+    },
+    "current": false,
+    "color": "#7a7060",
+    "bullets": {
+      "pt": [
+        "Elaboração, análise e verificação de contratos e minutas em transações imobiliárias."
+      ],
+      "en": [
+        "Drafted, analyzed, and reviewed contracts and draft agreements for real estate transactions."
+      ]
+    },
+    "tech": [
+      {
+        "pt": "Contratos",
+        "en": "Contracts"
+      },
+      {
+        "pt": "Operações Jurídicas",
+        "en": "Legal Operations"
+      }
+    ]
   }
 ]

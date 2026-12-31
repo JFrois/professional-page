@@ -15,7 +15,7 @@
           "en": "focus on automation and data"
         }
       },
-      { "name": "SQL", "context": "IBM / 99 / VOSS" },
+      { "name": "SQL", "context": "Thomson Reuters / IBM / 99 / VOSS" },
       { "name": "JavaScript", "context": null },
       { "name": "Java", "context": null }
     ]
@@ -35,7 +35,7 @@
       { "name": "Pandera", "context": "IBM" },
       { "name": "SQLAlchemy", "context": "IBM" },
       { "name": "Streamlit", "context": "IBM / VOSS" },
-      { "name": "Power BI", "context": "IBM" },
+      { "name": "Power BI", "context": "Thomson Reuters / IBM" },
       { "name": "IBM Cognos", "context": "IBM" },
       { "name": "Grafana", "context": "IBM" },
       { "name": "Looker", "context": "Loft" }
@@ -74,7 +74,7 @@
       { "name": "IBM RPA", "context": "IBM" },
       { "name": "Selenium", "context": "VOSS" },
       { "name": "CustomTkinter", "context": "VOSS" },
-      { "name": "Power Automate", "context": "IBM / VOSS" },
+      { "name": "Power Automate", "context": "Thomson Reuters / IBM / VOSS" },
       { "name": "Zendesk & APIs REST", "context": "QuintoAndar" },
       { "name": "Salesforce & Jira", "context": "Loft" }
     ]
